@@ -69,6 +69,10 @@ return {
 		opts = {
 			-- inline type/param hints (e.g. `request: Request<...>`); toggle with <leader>uh
 			inlay_hints = { enabled = false },
+			servers = {
+				-- oxlint LSP (repos using oxlint instead of ESLint); attaches only where an oxlint config exists
+				oxlint = {},
+			},
 		},
 	},
 }
